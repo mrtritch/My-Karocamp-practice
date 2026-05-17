@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>torob</title>
+    <style>
+        @font-face {
+            font-family: 'torob';
+            src: url('./torob-font.woff2') format('woff2');
+            font-weight: normal;
+        }
+
+        body {
+            height: 100vh;
+
+            box-sizing: border-box;
+            margin: 0;
+            font-family: 'torob', sans-serif;
+        }
+
+        .wrapper {
+
+            height: 100%;
+
+        }
+
+        .main-list {
+            display: grid;
+            grid-template-rows: repeat(auto-fit, 1fr);
+            grid-template-columns: repeat(8, 1fr);
+            background-color: #1a1e2c;
+        }
+
+
+        .menu {
+            display: flex;
+
+            span {
+                color: white;
+                padding: 10px;
+            }
+            a{
+                color: white;
+                
+            }
+            
+
+        }
+
+        .card {
+            
+            display: flex;
+            flex-direction: column;
+            background-color: #373d4f ;
+            border-radius: 15px;
+            margin: 6px;
+            padding: 4px;
+            justify-content: center;
+            align-items: center;
+            span{
+                color: white;
+            }
+        }
+
+        .img-1 {
+            width: 160px;
+            height: 170px;
+            border-radius: 7px;
+        }
+
+        .header {
+            border: 1px solid;
+            background-color: #373d4f;
+
+        }
+
+        .logo {
+            display: flex;
+        }
+
+        .logo-text {
+            color: white;
+            font-size: 25px;
+            margin: 10px;
+        }
+
+        .aside {
+            position:sticky;
+            top: 0;
+            width: 25%;
+            height: 100vh;
+            background-color: #373d4f;
+        }
+
+        .layout {
+            display: flex;
+            /* gap: 24px;
+            padding: 16px; */
+            flex-direction: row-reverse; 
+
+        }
+        
+    </style>
+
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 88 88" class="">
+                    <g fill="none">
+                        <path fill="#f1f5f9"
+                            d="M79.245 20.322l-.627.726c-2.474 2.656-5.814 4.2-9.462 4.313-.16.023-.342.023-.502.023-.456 0-.878-.023-1.31-.068 8.595 10.1 9.895 24.968 2.222 36.579-7.638 11.542-21.774 16.252-34.428 12.484h-.08c-5.13-1.34-10.944.68-14.022 5.414 3.192-4.847 2.736-11.055-.798-15.322v-.045c-8.333-10.079-9.473-24.72-1.87-36.16C26.692 15.67 42.766 11.22 56.195 17.031c-.57-1.476-.935-3.065-1.026-4.688-.114-2.95.741-5.788 2.371-8.171-18.012-5.902-38.532.567-49.476 17.137C-5.104 41.171.425 67.842 20.261 80.893c19.882 13.064 46.592 7.502 59.702-12.246 10.032-15.174 9.177-34.331-.707-48.348l-.011.023z">
+                        </path>
+                        <path fill="#f1f5f9"
+                            d="M31.969 10.22c-10.91 1.08-20.463 5.721-24.054 11.191C-5.195 41.216.3 67.853 20.193 80.905l.73-1.112c3.191-4.847 2.735-11.055-.799-15.322v-.045c-8.22-10.079-9.36-24.72-1.835-36.16C26.61 15.67 42.685 11.22 56.114 17.031c0 0-11.4-8.059-24.122-6.81h-.023z">
+                        </path>
+                        <path fill="#f1f5f9"
+                            d="M62.544 22.32s-.342-4.086 1.482-7.037c1.824-2.951 5.7-5.845 10.602-5.539 4.925.307 5.723 1.442 5.723 1.442s.114 3.972-1.254 6.242-4.218 5.606-8.322 6.446c-4.104.829-8.231-1.555-8.231-1.555z">
+                        </path>
+                        <path fill="#f1f5f9"
+                            d="M61.062 21.173s-.456-3.972 2.28-7.944c2.736-3.973 5.7-4.563 5.7-4.563S68.7 3.218 66.078.608c.228-.057-3.124.08-6.042 3.291-2.577 2.815-4.104 7.264-2.964 11.577 1.14 4.312 3.99 5.697 3.99 5.697z">
+                        </path>
+                    </g>
+                </svg>
+                <p class="logo-text">ترب</p>
+            </div>
+            <div class="menu">
+                <span><a href="">موبایل و کالای دیجییتال</a></span>
+                <span><a href="">لپ تاپ،کامپیوتر،اداری</a></span>
+                <span><a href="">هایپر مارکت</a></span>
+                <span><a href="">لوازم خانگی</a></span>
+                <span><a href="">مد و پوشاک</a></span>
+                <span><a href="">فرهنگی و هنری</a></span>
+                <span><a href="">ورزش و تناسب اندام</a></span>
+            </div>
+        </header>
+        <div class="layout">
+            <main class="container">
+                <div class="top-main-filter">
+
+                </div>
+                <div class="main-list">
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card2">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card3">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card card1">
+                        <img class="img-1" src="./280x280.webp" alt="phonepicture">
+                        <span>
+                            گوشی سامسونگ s25 FE 5G
+                        </span>
+                        <span>
+                            118/000/000 تومان
+                        </span>
+                        <div>
+                            <span>در 40 فروشگاه</span>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_0Y4nC4" />
+                                    <title>Icon / 16px / Bell</title>
+                                    <g id="Icon-/-16px-/-Bell" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="bell" transform="translate(2, 1.3333)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M10,4 C10,1.790861 8.209139,0 6,0 C3.790861,0 2,1.790861 2,4 C2,8.66666667 0,10 0,10 L12,10 C12,10 10,8.66666667 10,4"
+                                                id="Path" />
+                                            <path
+                                                d="M7.15333333,12.6666667 C6.91480149,13.0778696 6.47537907,13.3309709 6,13.3309709 C5.52462093,13.3309709 5.08519851,13.0778696 4.84666667,12.6666667"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                    width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+                                    <script xmlns="" />
+                                    <link xmlns="" />
+                                    <div xmlns="" id="in-page-channel-node-id"
+                                        data-channel-name="in_page_channel_Kd9lM0" />
+                                    <title>Icon / 16px / Heart</title>
+                                    <g id="Icon-/-16px-/-Heart" stroke="none" stroke-width="1" fill="none"
+                                        fill-rule="evenodd">
+                                        <rect id="Rectangle" x="0" y="0" width="16" height="16" />
+                                        <g id="heart" transform="translate(1.3333, 2)" stroke="#737373"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12.3052087,1.06088704 C11.6472372,0.381629641 10.7546508,0 9.82392001,0 C8.89318923,0 8.00060285,0.381629641 7.34263129,1.06088704 L6.66649606,1.75856813 L5.99036083,1.06088704 C4.61998291,-0.353159587 2.39816134,-0.35315957 1.02778344,1.06088707 C-0.342594465,2.47493372 -0.342594482,4.76755631 1.0277834,6.18160297 L1.70391863,6.87928406 L6.66649606,12 L11.6290735,6.87928406 L12.3052087,6.18160297 C12.9634892,5.50266436 13.3333333,4.58163464 13.3333333,3.621245 C13.3333333,2.66085537 12.9634892,1.73982565 12.3052087,1.06088704 Z"
+                                                id="Path" />
+                                        </g>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </main>
+            <aside class="aside">
+                <p>تست</p>
+            </aside>
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>
